@@ -1,0 +1,63 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.rhinotenders/mcp",
+  "title": "RhinoTenders Procurement Intelligence",
+  "description": "Read-only MCP server for Algerian public procurement tenders, organizations & KYB intelligence.",
+  "version": "1.0.0",
+  "websiteUrl": "https://rhinotenders.com/mcp",
+  "icons": [
+    {
+      "src": "https://rhinotenders.com/images/rhino-mark.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Meridtechnology/rhinotenders-mcp",
+    "source": "github",
+    "id": "1494017660"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.rhinotenders.com/api/v1/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token generated in your RhinoTenders dashboard (https://rhinotenders.com/dashboard/api). Format: Bearer <your_token>",
+          "value": "Bearer {rhinotenders_api_token}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "rhinotenders_api_token": {
+              "description": "Your RhinoTenders Production Data API token",
+              "isRequired": true,
+              "isSecret": true,
+              "placeholder": "1|your_production_token"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://api.rhinotenders.com/api/v1/sandbox/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Free 24-hour self-serve Sandbox Bearer token from https://rhinotenders.com/dashboard/api. Format: Bearer <your_sandbox_token>",
+          "value": "Bearer {rhinotenders_sandbox_token}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "rhinotenders_sandbox_token": {
+              "description": "Your free 24-hour RhinoTenders Sandbox token",
+              "isRequired": true,
+              "isSecret": true,
+              "placeholder": "1|your_sandbox_token"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "@meridtechnology/rhinotenders-mcp",
+  "version": "1.0.0",
+  "mcpName": "com.rhinotenders/mcp",
+  "description": "Official RhinoTenders MCP Server (Streamable HTTP & stdio bridge) for Algerian public procurement tenders, organizations, and Law 18-07 KYB company intelligence.",
+  "type": "module",
+  "license": "MIT",
+  "author": "SARL Merid Technology <contact@rhinotenders.com>",
+  "homepage": "https://rhinotenders.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Meridtechnology/rhinotenders-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Meridtechnology/rhinotenders-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "rhinotenders",
+    "algeria",
+    "procurement",
+    "tenders",
+    "bomop",
+    "baosem",
+    "kyb",
+    "claude",
+    "cursor",
+    "ai-agents"
+  ],
+  "bin": {
+    "rhinotenders-mcp": "./bin/rhinotenders-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "server.json",
+    "glama.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

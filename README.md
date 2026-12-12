@@ -1,14 +1,19 @@
 # RhinoTenders MCP Server
 
 [![Official Docs](https://img.shields.io/badge/Docs-rhinotenders.com%2Fmcp-6d28d9)](https://rhinotenders.com/mcp)
+[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.rhinotenders%2Fmcp-10b981)](https://registry.modelcontextprotocol.io/v0.1/servers/com.rhinotenders%2Fmcp/versions/latest)
 [![Protocol](https://img.shields.io/badge/MCP-Streamable%20HTTP%202025--06--18-059669)](https://modelcontextprotocol.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
+[![RhinoTenders Procurement Intelligence MCP connector](https://glama.ai/mcp/connectors/com.rhinotenders/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.rhinotenders/mcp)
 
 Official **Model Context Protocol (MCP)** server for **[RhinoTenders](https://rhinotenders.com/mcp)**, the AI procurement intelligence and B2B KYB platform for Algeria (BOMOP, BAOSEM, public tenders, online consultations, and CNRC/SCF company intelligence, built by SARL Merid Technology).
 
 Connect **Claude Code**, **Cursor**, **VS Code Copilot**, **OpenAI Codex**, **Antigravity**, or **Claude Desktop** directly to **8 read-only MCP tools**, **2 resources**, and **3 domain prompts** over stateless **Streamable HTTP** (zero local installation required) or via the optional lightweight stdio bridge included in this repository.
 
 - **Official MCP Setup & Documentation (11 languages):** https://rhinotenders.com/mcp (English: https://rhinotenders.com/en/mcp)
+- **Official MCP Registry Listing (`com.rhinotenders/mcp`):** https://registry.modelcontextprotocol.io/v0.1/servers/com.rhinotenders%2Fmcp/versions/latest
+- **Glama MCP Connector & Inspector:** https://glama.ai/mcp/connectors/com.rhinotenders/mcp
 - **REST & MCP Developer Reference:** https://rhinotenders.com/developers
 - **LLM Plain-Text Reference (`llms-full.txt`):** https://rhinotenders.com/developers/llms-full.txt
 - **Free 24-Hour Sandbox Token (self-serve):** https://rhinotenders.com/dashboard/api

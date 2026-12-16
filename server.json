@@ -3,7 +3,7 @@
   "name": "com.rhinotenders/mcp",
   "title": "RhinoTenders Procurement Intelligence",
   "description": "Read-only MCP server for Algerian public procurement tenders, organizations & KYB intelligence.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://rhinotenders.com/mcp",
   "icons": [
     {
@@ -16,6 +16,36 @@
     "source": "github",
     "id": "1494017660"
   },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "rhinotenders-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "RHINOTENDERS_API_TOKEN",
+          "description": "Your RhinoTenders Production or free 24-hour Sandbox Bearer token from https://rhinotenders.com/dashboard/api",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "RHINOTENDERS_ENV",
+          "description": "Target environment: production (default) or sandbox",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "production",
+          "choices": [
+            "production",
+            "sandbox"
+          ]
+        }
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",

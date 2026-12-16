@@ -1,5 +1,5 @@
 {
-  "name": "@meridtechnology/rhinotenders-mcp",
+  "name": "rhinotenders-mcp",
   "version": "1.0.0",
   "mcpName": "com.rhinotenders/mcp",
   "description": "Official RhinoTenders MCP Server (Streamable HTTP & stdio bridge) for Algerian public procurement tenders, organizations, and Law 18-07 KYB company intelligence.",
@@ -9,7 +9,7 @@
   "homepage": "https://rhinotenders.com/mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Meridtechnology/rhinotenders-mcp.git"
+    "url": "git+https://github.com/Meridtechnology/rhinotenders-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/Meridtechnology/rhinotenders-mcp/issues"
@@ -30,7 +30,7 @@
     "ai-agents"
   ],
   "bin": {
-    "rhinotenders-mcp": "./bin/rhinotenders-mcp.mjs"
+    "rhinotenders-mcp": "bin/rhinotenders-mcp.mjs"
   },
   "files": [
     "bin/",
